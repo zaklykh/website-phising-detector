@@ -1,9 +1,3 @@
-"""Penjelasan singkat hasil deteksi phishing memakai Groq API.
-
-Letakkan file ini di folder `core/` (sejajar dengan views.py).
-Fungsi `explain_url` tidak pernah melempar error: kalau API key kosong,
-jaringan putus, atau API menolak, hasilnya `None` dan deteksi tetap berjalan.
-"""
 import logging
 import os
 
