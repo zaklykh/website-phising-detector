@@ -30,19 +30,19 @@ Evaluasi pada 20% data uji (nilai persisnya tersimpan di `model/metrics.json` da
 
 | Metrik | Nilai |
 |---|---|
-| Accuracy | [ISI dari metrics.json]% |
-| Precision | [ISI dari metrics.json]% |
-| Recall | [ISI dari metrics.json]% |
-| F1-score | [ISI dari metrics.json]% |
+| Accuracy | 87.53% |
+| Precision | 86.79% |
+| Recall | 88.54% |
+| F1-score | 87.66% |
 
 Uji kasus manual:
 
 | URL | Prediksi | Keyakinan | Catatan |
 |---|---|---|---|
-| `https://netflix.com/id/` | Phishing | 64,0% | Salah (false positive), lihat Refleksi |
-| `https://www.netflix.com/id/` | [ISI setelah dicoba] | [ISI] | Sama dengan di atas, tetapi memakai `www` |
-| [ISI URL phishing contoh] | [ISI] | [ISI] | [ISI] |
-| [ISI URL legitimate contoh] | [ISI] | [ISI] | [ISI] |
+| `https://netflix.com/id/` | Phishing | 64,0% | Salah (false positive), karena tidak memakai `www` |
+| `https://www.netflix.com/id/` | Legitimate | 97% | Benar, tetapi memakai `www` |
+| `https://www.youtube.com/` | Legitimate | 100% | Benar |
+| `https://instagram.com` | Legitimate | 70,45% | Benar, walaupun tidak memakai `www` |
 
 ## Cara menjalankan
 
